@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FreshRealm is a Food-as-a-Service (FaaS) company that provides a platform for fresh meal delivery to businesses and consumers. It offers a customizable meal program, leveraging technology to manage ordering, logistics, and nutrition. FreshRealm aims to simplify healthy eating by handling menu planning, preparation, and delivery, allowing clients to focus on their core operations while ensuring employees receive fresh, balanced meals.
+FreshRealm is a Food-as-a-Service (FaaS) company that provides fresh meal solutions to brands and retailers. It partners with companies like Marley Spoon to deliver fresh food at scale, leveraging a national infrastructure to reduce costs and accelerate market reach. FreshRealm offers omnichannel, asset‑light enablement, and supports D2C growth, nutrition programs, and specialty meal offerings such as UFC‑branded meals. The company focuses on innovative fresh food logistics, sustainability, and performance nutrition for a broad consumer base.
 
-**Areas:** Company · Food-as-a-Service · Meal Delivery · B2B Platform · Nutrition
+**Areas:** Food · Service · FreshFood · B2B · FaaS
 
 ## FreshRealm on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for FreshRealm is published on APIs.io rather than in this r
 
 ### APIs (1)
 
-- [FreshRealm API](https://apis.io/apis/freshrealm/freshrealm-api/) — API for FreshRealm platform
+- [FreshRealm API](https://apis.io/apis/freshrealm/freshrealm-api/) — API documentation not publicly available
 
 ### Published properties
 
@@ -106,14 +106,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
